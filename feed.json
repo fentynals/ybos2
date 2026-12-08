@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated": "2026-12-08T11:27:16.701Z",
+    "updated": "2026-12-08T18:34:39.086Z",
     "kernel": "FABLE-5",
     "studio": "4ada3995-48d7-42b4-9265-70736b397aaf",
     "game": "HEADTAP",
@@ -9,13 +9,13 @@
       "placeId": 124673719670870,
       "universeId": 10194619622,
       "name": "[DUELS] HEAD TAP🔫",
-      "playing": 3,
-      "visits": 313680,
-      "favorites": 18908,
+      "playing": 0,
+      "visits": 313756,
+      "favorites": 18912,
       "maxPlayers": 25,
       "likes": 1409,
       "dislikes": 156,
-      "fetched": "2026-12-08T02:05:35Z"
+      "fetched": "2026-12-08T18:34:39Z"
     },
     "analytics": {
       "updated": "2026-12-08T11:27:14.022Z",
