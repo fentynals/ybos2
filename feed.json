@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated": "2026-12-08T22:45:00.998Z",
+    "updated": "2026-12-09T07:17:46.419Z",
     "kernel": "FABLE-5",
     "studio": "4ada3995-48d7-42b4-9265-70736b397aaf",
     "game": "HEADTAP",
@@ -18,7 +18,7 @@
       "fetched": "2026-12-08T18:34:39Z"
     },
     "analytics": {
-      "updated": "2026-12-08T22:44:59.581Z",
+      "updated": "2026-12-09T07:17:44.793Z",
       "tiktok": {
         "followers": 0,
         "views": 298,
@@ -69,12 +69,6 @@
         }
       ],
       "series": [
-        {
-          "d": "11-09",
-          "tiktok": 297,
-          "youtube": 266,
-          "instagram": 0
-        },
         {
           "d": "11-10",
           "tiktok": 297,
@@ -245,6 +239,12 @@
         },
         {
           "d": "12-08",
+          "tiktok": 298,
+          "youtube": 266,
+          "instagram": 0
+        },
+        {
+          "d": "12-09",
           "tiktok": 298,
           "youtube": 266,
           "instagram": 0
